@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b55">
+  <title>SBWF Worldwide Radio & News</title>
+  <style>
+    :root { --navy:#102b55; --blue:#1d4e89; --gold:#d7af42; --ink:#162033; --paper:#f5f7fb; --white:#fff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:Arial, Helvetica, sans-serif; line-height:1.55; }
+    header { position:sticky; top:0; z-index:10; display:flex; align-items:center; justify-content:space-between; gap:20px; padding:12px 5%; background:rgba(255,255,255,.96); border-bottom:1px solid #dde3ec; }
+    .brand { display:flex; align-items:center; gap:10px; color:var(--navy); text-decoration:none; }
+    .mark { display:grid; place-items:center; width:42px; height:42px; border-radius:50%; background:var(--navy); color:var(--gold); }
+    .brand b { display:block; font-size:20px; letter-spacing:2px; }
+    .brand small { display:block; color:#64718a; font-size:9px; letter-spacing:1.2px; }
+    nav { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:12px; }
+    nav a { color:#33425a; text-decoration:none; font-size:13px; font-weight:bold; }
+    nav a:hover { color:var(--blue); }
+    main { width:min(1120px, 90%); margin:auto; }
+    .hero { min-height:420px; display:flex; flex-direction:column; justify-content:center; margin-top:24px; padding:70px 8%; border-radius:18px; color:white; background:linear-gradient(125deg, rgba(16,43,85,.96), rgba(29,78,137,.78)), radial-gradient(circle at 85% 20%, #d7af42 0, transparent 24%), #102b55; }
+    .hero p:first-child { color:#f5d889; font-size:12px; letter-spacing:2px; }
+    .hero h1 { max-width:700px; margin:8px 0 18px; font-size:clamp(42px, 7vw, 78px); line-height:1.02; }
+    .hero h1 span { color:var(--gold); }
+    .hero p { max-width:620px; font-size:18px; }
+    .cta, button { border:0; border-radius:7px; cursor:pointer; }
+    .cta { display:inline-block; width:max-content; margin-top:12px; padding:12px 18px; color:var(--navy); background:var(--gold); text-decoration:none; font-weight:bold; }
+    section { scroll-margin-top:110px; margin:28px 0; padding:32px; border:1px solid #e1e6ef; border-radius:14px; background:white; }
+    section h2 { margin-top:0; color:var(--navy); }
+    .grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+    .card { padding:20px; border:1px solid #e3e7ef; border-radius:10px; background:#fafbfe; }
+    .card h3 { margin-top:0; color:var(--blue); }
+    .card a { color:var(--blue); font-weight:bold; }
+    .share-row { display:flex; flex-wrap:wrap; gap:10px; }
+    button { padding:10px 14px; color:white; background:var(--blue); }
+    button.secondary { color:var(--navy); background:#edf2f8; }
+    input, textarea, select { width:100%; padding:10px; border:1px solid #ccd5e2; border-radius:6px; font:inherit; }
+    form label { display:block; margin:10px 0; }
+    .status { min-height:24px; color:#536174; }
+    footer { margin-top:40px; padding:28px 5%; text-align:center; color:#dde6f3; background:var(--navy); }
+    @media (max-width:760px) {
+      header { align-items:flex-start; }
+      nav { max-width:230px; }
+      .grid { grid-template-columns:1fr; }
+      section { padding:24px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home" aria-label="SBWF home">
+      <span class="mark">◆</span>
+      <span><b>SBWF</b><small>WORLDWIDE RADIO &amp; NEWS</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#news">News</a>
+      <a href="#radio">Radio</a>
+      <a href="#communities">Forums</a>
+      <a href="#heritage">History</a>
+      <a href="#support">Support</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <p>INDEPENDENT PUBLIC-INTEREST MEDIA</p>
+      <h1>Stay informed.<br>Stay connected<span>.</span></h1>
+      <p>Source-linked reporting, public resources and responsible community information.</p>
+      <a class="cta" href="#news">Explore the newsroom</a>
+    </section>
+
+    <section id="radio">
+      <h2>SBWF Worldwide Radio</h2>
+      <p>Discover worldwide public stations and approved music listings. All broadcasts remain subject to the station's rights and availability.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Nigeria</h3>
+          <p>Public radio stations and news services.</p>
+          <a href="https://www.radio.net/country/nigeria" target="_blank" rel="noopener noreferrer">Browse stations</a>
+        </article>
+        <article class="card">
+          <h3>Ghana</h3>
+          <p>Public radio stations and regional news.</p>
+          <a href="https://www.radio.net/country/ghana" target="_blank" rel="noopener noreferrer">Browse stations</a>
+        </article>
+        <article class="card">
+          <h3>United Kingdom</h3>
+          <p>Public broadcasting and independent radio.</p>
+          <a href="https://www.radio.net/country/united-kingdom" target="_blank" rel="noopener noreferrer">Browse stations</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="share">
+      <h2>Share SBWF</h2>
+      <p>Share the official website or a community section directly using your device.</p>
+      <div class="share-row">
+        <button type="button" data-share="home">Share SBWF website</button>
+        <button type="button" data-share="radio">Share worldwide radio</button>
+        <button type="button" data-share="communities">Share public forums</button>
+      </div>
+      <p class="status" id="shareStatus" role="status"></p>
+    </section>
+
+    <section id="news">
+      <h2>Latest approved news</h2>
+      <p>No stories have been approved yet. Public sources remain available below.</p>
+      <div class="grid">
+        <article class="card"><h3>UN News</h3><p>Global reporting and public-interest updates.</p><a href="https://news.un.org/en/" target="_blank" rel="noopener noreferrer">Visit UN News</a></article>
+        <article class="card"><h3>UNICEF Nigeria</h3><p>Humanitarian reports and public resources.</p><a href="https://www.unicef.org/nigeria/" target="_blank" rel="noopener noreferrer">Visit UNICEF Nigeria</a></article>
+        <article class="card"><h3>Supreme Court of Nigeria</h3><p>Official public court information.</p><a href="https://www.website.supremecourt.gov.ng/" target="_blank" rel="noopener noreferrer">Visit the court</a></article>
+      </div>
+    </section>
+
+    <section id="communities">
+      <h2>Public forums directory</h2>
+      <p>Public discussion spaces for unity, brotherhood, cultural heritage, education, wellbeing and peaceful community support. SBWF is independent and does not claim affiliation with listed groups.</p>
+      <p>Listings should include independently verifiable public links. No private membership lists, operational structures or sensitive personal information are published.</p>
+    </section>
+
+    <section id="heritage">
+      <h2>History &amp; Public Cultural Context</h2>
+      <p>Published accounts of Eiye history disagree about exact dates and founders. SBWF presents these accounts as educational context, not as an official history or endorsement.</p>
+      <div class="grid">
+        <article class="card"><h3>IRB Country Report</h3><p>Canadian public country-information reporting.</p><a href="https://www.irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=456465" target="_blank" rel="noopener noreferrer">Read report</a></article>
+        <article class="card"><h3>Vanguard</h3><p>Published historical account.</p><a href="https://www.vanguardngr.com/2013/03/leaders-of-tomorrow-persons-of-character-or-criminals/amp/" target="_blank" rel="noopener noreferrer">Read account</a></article>
+        <article class="card"><h3>Founder</h3><p>Oluwadareais (Joshua Okposio) is identified as founder of Supreme Brotherhood World Forum.</p><a href="https://audiomack.com/oluwadareais1" target="_blank" rel="noopener noreferrer">Public profile</a></article>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>Humanitarian support</h2>
+      <p>Donations remain unavailable until organisational verification and financial-transparency arrangements are complete.</p>
+      <button type="button" disabled>Donations unavailable</button>
+    </section>
+  </main>
+
+  <footer>SBWF is independent and not affiliated with private groups. Public information only.</footer>
+  <script>
+    const status = document.getElementById('shareStatus');
+    document.querySelectorAll('[data-share]').forEach((button) => {
+      button.addEventListener('click', async () => {
+        const section = button.dataset.share;
+        const url = section === 'home' ? location.href.split('#')[0] : `${location.href.split('#')[0]}#${section}`;
+        const titles = { home:'SBWF Worldwide Radio & News', radio:'SBWF Worldwide Radio', communities:'SBWF Public Forums Directory' };
+        try {
+          if (navigator.share) await navigator.share({ title: titles[section], text:'SBWF — public radio and information', url });
+          else {
+            await navigator.clipboard.writeText(url);
+            status.textContent = 'Link copied to your clipboard.';
+          }
+        } catch (error) {
+          status.textContent = 'Sharing was cancelled.';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
